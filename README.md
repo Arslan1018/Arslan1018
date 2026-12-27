@@ -1,27 +1,17 @@
 # Arslan Arshad
 
-**CS Student | Aspiring Mobile Developer**
-Institute of Space Technology (IST), Islamabad, Pakistan 🇵🇰 · Class of 2028
+I build Android apps with Java and Kotlin. My projects explore how people interact with software, from placing a restaurant order on a phone to moving objects in 3D with a pinch.
 
-## About
-I build Android apps with Kotlin and have hands-on experience developing websites with WordPress. I'm strengthening my fundamentals in data structures, algorithms and Git.
+I'm studying computer science at the Institute of Space Technology in Islamabad (Class of 2028). **I'm open to Android development internships** and open-source collaboration. [Connect on LinkedIn](https://www.linkedin.com/in/arslan-arshad-849398284).
 
-## Tech Stack
-| Area | Tools |
-|---|---|
-| Mobile | Kotlin, Android Studio |
-| Web | WordPress, HTML, CSS, JavaScript |
-| Languages | Kotlin, Python, C++, Java, JavaScript |
-| Tools | Git, GitHub, VS Code |
+## Selected projects
 
-## Currently
-- Building my first Android projects in Kotlin
-- Looking for internships and open-source projects to learn from
+| Project | What you can do | Built with |
+| --- | --- | --- |
+| [Dine Smart](https://github.com/Arslan1018/Dine_Smart) | Place orders from your table and manage restaurant orders. | Android, Java |
+| [StudyShare](https://github.com/Arslan1018/Study-Share) | Share study notes and discover material from other students. | Android, Java |
+| [AetherGrip 3D](https://github.com/Arslan1018/aethergrip-3d) | Assemble three virtual cores with hand gestures and compare how depth cues affect placement. | TypeScript, Three.js, MediaPipe |
 
-## Planned Projects
-- [ ] Android to-do app with Room database
-- [ ] Weather app using a REST API
-- [ ] Personal portfolio website
+## What I'm working on
 
-## Connect
-[LinkedIn](https://www.linkedin.com/in/arslan-arshad-849398284)
+I'm developing my Kotlin skills in Android Studio and practicing data structures and algorithms. I also build WordPress sites and work with HTML, CSS and JavaScript.
