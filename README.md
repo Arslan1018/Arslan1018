@@ -1,17 +1,34 @@
 # Arslan Arshad
 
-I build Android apps with Java and Kotlin. My projects explore how people interact with software, from placing a restaurant order on a phone to moving objects in 3D with a pinch.
+I work across **GTM engineering, web development, app development and AI automation**. I’m interested in how software can help people find the right customers, share information and spend less time on repetitive work.
 
-I'm studying computer science at the Institute of Space Technology in Islamabad (Class of 2028). **I'm open to Android development internships** and open-source collaboration. [Connect on LinkedIn](https://www.linkedin.com/in/arslan-arshad-849398284).
+| GTM engineering | Web development | App development | AI automation |
+| --- | --- | --- | --- |
+| Prospect research, lead qualification and CRM workflows | WordPress sites and interactive experiences with JavaScript and TypeScript | Android apps built with Java and Kotlin | Exploring AI for research summaries, data enrichment and follow-up drafts |
 
-## Selected projects
+## Featured projects
 
-| Project | What you can do | Built with |
-| --- | --- | --- |
-| [Dine Smart](https://github.com/Arslan1018/Dine_Smart) | Place orders from your table and manage restaurant orders. | Android, Java |
-| [StudyShare](https://github.com/Arslan1018/Study-Share) | Share study notes and discover material from other students. | Android, Java |
-| [AetherGrip 3D](https://github.com/Arslan1018/aethergrip-3d) | Assemble three virtual cores with hand gestures and compare how depth cues affect placement. | TypeScript, Three.js, MediaPipe |
+### [AetherGrip 3D](https://github.com/Arslan1018/aethergrip-3d)
+Can a pinch replace a mouse click? This browser experiment uses a webcam to track hand gestures. Move three virtual cores into place and compare how shadows and alignment rings affect accuracy.
 
-## What I'm working on
+**TypeScript · Three.js · MediaPipe**
 
-I'm developing my Kotlin skills in Android Studio and practicing data structures and algorithms. I also build WordPress sites and work with HTML, CSS and JavaScript.
+### [Dine Smart](https://github.com/Arslan1018/Dine_Smart)
+An Android app that connects table ordering with restaurant management. Guests place orders from their tables and staff manage incoming orders.
+
+**Android · Java**
+
+### [StudyShare](https://github.com/Arslan1018/Study-Share)
+An Android app where students can share their notes and find study materials from classmates.
+
+**Android · Java**
+
+## What I’m exploring next
+
+How could a sales team turn scattered company research into a useful CRM entry? I’m interested in combining a web review screen with AI-generated summaries so a person can check the sources and approve the details before they reach the CRM.
+
+## Connect
+
+I’m studying computer science at the Institute of Space Technology in Islamabad (Class of 2028). I’m open to internships and collaborations across all four areas.
+
+[LinkedIn](https://www.linkedin.com/in/arslan-arshad-849398284) · [GitHub repositories](https://github.com/Arslan1018?tab=repositories)
